@@ -1,0 +1,15 @@
+.venv
+.venv_win
+.git
+.github
+__MACOSX
+__pycache__
+**/__pycache__
+*.pyc
+.DS_Store
+**/.DS_Store
+.vscode
+app_backup.py
+.env
+.env.*
+data/processed/*.csv

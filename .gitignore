@@ -1,0 +1,34 @@
+# Virtual environments
+.venv/
+.venv_win/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Operating system files
+.DS_Store
+__MACOSX/
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Backup files
+app_backup.py
+
+# Generated training datasets
+data/processed/*.csv
+
+# Logs
+*.log
+data/raw/train.csv

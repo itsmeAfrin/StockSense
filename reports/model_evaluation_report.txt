@@ -1,0 +1,81 @@
+
+STOCKSENSE
+MODEL EVALUATION AND BUSINESS INSIGHTS REPORT
+
+1. PROJECT OVERVIEW
+
+StockSense is a retail demand forecasting and inventory
+replenishment planning project using machine learning.
+
+The objective is to forecast product demand and use the
+predictions to support inventory replenishment decisions.
+
+2. MODEL PERFORMANCE COMPARISON
+
+            Model    MAE   RMSE     R2
+Linear Regression 6.9115 9.0321 0.9181
+    Random Forest 6.3637 8.3021 0.9308
+Gradient Boosting 6.6729 8.7352 0.9234
+
+3. BEST PERFORMING MODEL
+
+Selected Model: Random Forest
+
+MAE: 6.3637
+RMSE: 8.3021
+R2 Score: 0.9308
+
+Random Forest achieved the lowest MAE and RMSE and the
+highest R2 score among the three evaluated models.
+
+4. IMPORTANT FEATURES
+
+Top features influencing Random Forest predictions:
+
+rolling_mean_7: 40.46%
+lag_7: 38.77%
+lag_14: 6.59%
+rolling_mean_28: 5.51%
+lag_28: 4.40%
+
+These values represent model feature importance,
+not causal relationships.
+
+5. INVENTORY REPLENISHMENT RESULTS
+
+Total store-item combinations: 500
+
+Products requiring replenishment: 500
+
+Products with sufficient inventory: 0
+
+Lead time assumption: 7 days
+Service level assumption: 95%
+Current inventory assumption: 6 days of average demand
+
+6. BUSINESS INSIGHTS
+
+- Historical demand patterns are useful for forecasting.
+- Random Forest performed best among the evaluated models.
+- Demand variability is incorporated into safety stock.
+- Reorder points help identify when replenishment is needed.
+- Suggested order quantities support inventory planning.
+
+7. LIMITATIONS
+
+- The dataset contains historical sales, not actual inventory.
+- Supplier lead times are assumed to be 7 days.
+- Current inventory is simulated using 6 days of average demand.
+- Replenishment results are illustrative, not actual purchase orders.
+- Predictions use historical sales information available up to
+  each test date for rolling one-day-ahead forecasting.
+
+8. CONCLUSION
+
+The StockSense prototype demonstrates how machine learning
+can support retail demand forecasting and inventory planning.
+
+Random Forest was the best-performing model in this experiment.
+The replenishment module translates predicted demand into
+illustrative reorder recommendations.
+

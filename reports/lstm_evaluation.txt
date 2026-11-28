@@ -1,0 +1,10 @@
+STOCKSENSE - LSTM EVALUATION
+============================
+Training samples: 100000
+Testing samples: 182500
+Sequence length: 28
+Epochs: 5
+MAE: 7.1828
+RMSE: 9.4322
+R2 Score: 0.9106
+Execution time: 0.75 minutes
