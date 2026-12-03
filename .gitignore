@@ -1,3 +1,4 @@
+
 # Virtual environments
 .venv/
 .venv_win/
@@ -23,12 +24,5 @@ Thumbs.db
 .vscode/
 .idea/
 
-# Backup files
-app_backup.py
-
-# Generated training datasets
-data/processed/*.csv
-
 # Logs
 *.log
-data/raw/train.csv
